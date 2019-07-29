@@ -61,8 +61,7 @@ Also, here are a few points that need to be addressed:
 ```markdown
 **As a** user **I want** to log in **so that** I can do stuff with the companies that I have access to.
 
-### Status
-:construction:
+### Status :construction:
 
 
 ### Acceptance Criteria
