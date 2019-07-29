@@ -5,8 +5,7 @@
 **so that** I can quickly get an overview over the lowest liquidity of the company for each month.
 
 
-### Status
-:large_blue_circle:
+### Status: :large_blue_circle:
 
 
 
