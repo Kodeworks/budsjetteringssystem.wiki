@@ -26,8 +26,7 @@ The user story should have a reason to exist: what do I need as the user describ
 This part details any detail that could not be passed by the summary.
 ]
 
-### Status
-[One of the status emojis listed in the summary]
+### Status [One of the status emojis listed in the summary]
 
 
 ### Acceptance Criteria
