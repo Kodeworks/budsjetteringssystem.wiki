@@ -1,4 +1,5 @@
 * [**Home**](https://github.com/Kodeworks/liquidator-frontend/wiki)
 * [**User Stories**](https://github.com/Kodeworks/liquidator-frontend/wiki/User-Stories-Template)
-  * [**Dashboard Minimum Liquidity**](https://github.com/Kodeworks/liquidator-frontend/wiki/User-Stories:-Dashboard-minimum-liquidity)
-  * [**Login**](https://github.com/Kodeworks/liquidator-frontend/wiki/User-Stories:-Login)
+  * [**Dashboard Minimum Liquidity**](https://github.com/Kodeworks/liquidator-frontend/wiki/User-Stories:-Dashboard-minimum-liquidity) :construction: 
+  * [**Login**](https://github.com/Kodeworks/liquidator-frontend/wiki/User-Stories:-Login) :heavy_check_mark:
+  * [**Set New Password**](https://github.com/Kodeworks/liquidator-frontend/wiki/User-Stories:-Set-new-password)  :large_blue_circle:
