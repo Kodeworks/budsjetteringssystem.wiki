@@ -80,5 +80,3 @@ Please also note:
 * [Testing branch URL](https://github.com/Kodeworks/liquidator-frontend/tree/feature/login)
 * [Staging URL](https://liquidator.kodeworks.no/login)
 ```
-
-Test change.
